@@ -1,7 +1,7 @@
 :root{
   --bg:#F7F5F0; --bg-2:#EFE9E2; --ink:#1E2345; --muted:#686B80; --line:#E4DED6;
   --g:clamp(18px,4vw,56px); --max:1240px;
-  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
