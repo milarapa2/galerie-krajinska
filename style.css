@@ -176,3 +176,17 @@ footer .logo{width:74px;height:40px}
 @media (max-width:560px){.logo{width:120px;height:65px}}
 /* mobil: v sekci s otázkami text před fotkou */
 @media (max-width:900px){.qs>div:not(.ph){order:-1}}
+/* menu: po najetí oranžový čtverec (#EA5A1E), bílé písmo; velikost počítá nav.js */
+@media (min-width:901px){nav{column-gap:96px}}
+nav{position:relative;isolation:isolate}
+nav a{position:relative;background:none!important;transition:color .25s}
+nav a::before{content:"";position:absolute;left:50%;bottom:calc(-1 * var(--sq-down,40px));width:var(--sq,140px);height:var(--sq,140px);background:#EA5A1E;transform:translateX(-50%) scale(0);transition:transform .3s cubic-bezier(.2,.7,.2,1);z-index:-1}
+nav a:hover,nav a:focus-visible{color:#fff}
+nav a:hover::before,nav a:focus-visible::before{transform:translateX(-50%) scale(1)}
+nav a:last-child{padding-right:var(--last-pad,0px)}
+nav a:last-child::before{left:auto;right:0;transform:scale(0)}
+nav a:last-child:hover::before,nav a:last-child:focus-visible::before{transform:scale(1)}
+@media (max-width:900px){nav a::before{display:none}nav a:hover{color:inherit}nav a:last-child{padding-right:0}}
+/* sticky horní navigace */
+header{position:sticky;top:0;z-index:50}
+header::after{content:"";position:absolute;inset:0 -100vmax;background:var(--bg);z-index:-1}
