@@ -190,3 +190,6 @@ nav a:last-child:hover::before,nav a:last-child:focus-visible::before{transform:
 /* sticky horní navigace */
 header{position:sticky;top:0;z-index:50}
 header::after{content:"";position:absolute;inset:0 -100vmax;background:var(--bg);z-index:-1}
+/* čtverec v menu se objeví hned celý, bez animace */
+nav a::before{transition:none!important}
+nav a{transition:none!important}
