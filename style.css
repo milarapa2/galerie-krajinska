@@ -174,3 +174,5 @@ a.ul{text-decoration:underline;text-underline-offset:3px;text-decoration-thickne
 .logo{width:150px;height:81px;border-radius:0;background:url(img/logo-text.png) left center/contain no-repeat}
 footer .logo{width:74px;height:40px}
 @media (max-width:560px){.logo{width:120px;height:65px}}
+/* mobil: v sekci s otázkami text před fotkou */
+@media (max-width:900px){.qs>div:not(.ph){order:-1}}
