@@ -202,3 +202,4 @@ nav a{transition:none!important}
 .ft-c .ig svg{width:19px;height:19px}
 @media (max-width:560px){.hd-right{flex-wrap:wrap;justify-content:center;gap:4px 18px}}
 .questions li{font-weight:400;font-style:italic}
+.questions li{font-weight:300;font-size:clamp(17px,1.6vw,21px);padding:10px 0}
