@@ -193,3 +193,12 @@ header::after{content:"";position:absolute;inset:0 -100vmax;background:var(--bg)
 /* čtverec v menu se objeví hned celý, bez animace */
 nav a::before{transition:none!important}
 nav a{transition:none!important}
+/* Instagram ikona v hlavičce a patičce */
+.hd-right{display:flex;align-items:center;gap:clamp(24px,3vw,48px)}
+.ig{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:var(--ink);transition:color .2s}
+.ig:hover{color:#EA5A1E}
+.ft-c{display:inline-flex;align-items:center;gap:14px}
+.ft-c .ig{width:36px;height:36px}
+.ft-c .ig svg{width:19px;height:19px}
+@media (max-width:560px){.hd-right{flex-wrap:wrap;justify-content:center;gap:4px 18px}}
+.questions li{font-weight:400;font-style:italic}
